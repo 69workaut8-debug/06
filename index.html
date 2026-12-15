@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аба ырайы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🌤 Аба ырайы</h1>
+        <p>Каалаган шаардын аба ырайын билиңиз</p>
+
+        <div class="search">
+            <input type="text" id="cityInput"
+                   placeholder="Шаардын атын жазыңыз...">
+            <button id="searchBtn">Издөө</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="weather" class="weather hidden">
+            <h2 id="cityName"></h2>
+            <div id="weatherIcon">🌤</div>
+            <h1 id="temperature">0°C</h1>
+            <p id="description"></p>
+
+            <div class="details">
+                <div>
+                    <h3>💧 Нымдуулук</h3>
+                    <p id="humidity">0%</p>
+                </div>
+
+                <div>
+                    <h3>💨 Шамал</h3>
+                    <p id="wind">0 км/саат</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="forecast"></div>
+    </div>
+    <!-- 1. Шаарлардын тизмеси -->
+<div class="extra-section">
+    <h2>🏙 Шаарлардын тизмеси</h2>
+    <div id="cities"></div>
+</div>
+
+<!-- 3. Акыркы изделген шаарлар -->
+<div class="extra-section">
+    <h2>🔍 Акыркы изделген шаарлар</h2>
+    <div id="history"></div>
+</div>
+
+<!-- 4. 20 градустан жогору күндөр -->
+<div class="extra-section">
+    <h2>🔥 20°C жогору күндөр</h2>
+    <div id="warmDays"></div>
+</div>
+
+<!-- 5. Автоматтык жаңылоо -->
+<div class="extra-section">
+    <h2>🔄 Маалыматты жаңылоо</h2>
+    <p id="updateTime">Жаңыланууну күтүүдө...</p>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
